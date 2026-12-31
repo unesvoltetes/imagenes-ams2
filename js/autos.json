@@ -357,7 +357,7 @@
     "LUCES": "SI",
     "DLC": "NO",
     "FABRICANTE": "MINI",
-    "PAIS": "Brazil"
+    "PAIS": "UK"
   },
   {
     "AUTO": "MINI Cooper S 1965 B",
@@ -375,7 +375,7 @@
     "LUCES": "SI",
     "DLC": "NO",
     "FABRICANTE": "MINI",
-    "PAIS": "Brazil"
+    "PAIS": "UK"
   },
   {
     "AUTO": "Lotus 23",
@@ -411,7 +411,7 @@
     "LUCES": "NO",
     "DLC": "NO",
     "FABRICANTE": "MINI",
-    "PAIS": "Brazil"
+    "PAIS": "UK"
   },
   {
     "AUTO": "Courage C60 Hybrid",
@@ -429,7 +429,7 @@
     "LUCES": "SI",
     "DLC": "SI",
     "FABRICANTE": "Courage",
-    "PAIS": "Germany"
+    "PAIS": "France"
   },
   {
     "AUTO": "Dallara SP1",
@@ -447,7 +447,7 @@
     "LUCES": "SI",
     "DLC": "SI",
     "FABRICANTE": "Dallara",
-    "PAIS": "Germany"
+    "PAIS": "Italy"
   },
   {
     "AUTO": "Dodge Viper ACR",
@@ -501,7 +501,7 @@
     "LUCES": "SI",
     "DLC": "SI",
     "FABRICANTE": "Lola",
-    "PAIS": "Germany"
+    "PAIS": "UK"
   },
   {
     "AUTO": "Lola B05/40 V8",
@@ -519,7 +519,7 @@
     "LUCES": "SI",
     "DLC": "SI",
     "FABRICANTE": "Lola",
-    "PAIS": "Germany"
+    "PAIS": "UK"
   },
   {
     "AUTO": "Cadillac DPi-VR",
@@ -537,7 +537,7 @@
     "LUCES": "SI",
     "DLC": "SI",
     "FABRICANTE": "Cadillac",
-    "PAIS": "Brazil"
+    "PAIS": "USA"
   },
   {
     "AUTO": "Cadillac V-Series.R",
@@ -555,7 +555,7 @@
     "LUCES": "SI",
     "DLC": "SI",
     "FABRICANTE": "Cadillac",
-    "PAIS": "Germany"
+    "PAIS": "USA"
   },
   {
     "AUTO": "Caterham Academy",
@@ -645,7 +645,7 @@
     "LUCES": "SI",
     "DLC": "NO",
     "FABRICANTE": "Chevrolet",
-    "PAIS": "UK"
+    "PAIS": "USA"
   },
   {
     "AUTO": "Dallara F301",
@@ -663,7 +663,7 @@
     "LUCES": "NO",
     "DLC": "NO",
     "FABRICANTE": "Dallara",
-    "PAIS": "Brazil"
+    "PAIS": "Italy"
   },
   {
     "AUTO": "Dallara F309",
@@ -681,7 +681,7 @@
     "LUCES": "NO",
     "DLC": "NO",
     "FABRICANTE": "Dallara",
-    "PAIS": "Brazil"
+    "PAIS": "Italy"
   },
   {
     "AUTO": "Formula Vintage Gen1 Model1",
@@ -2067,7 +2067,7 @@
     "LUCES": "NO",
     "DLC": "NO",
     "FABRICANTE": "Iveco",
-    "PAIS": "Brazil"
+    "PAIS": "Italy"
   },
   {
     "AUTO": "MAN TGX",
@@ -2085,7 +2085,7 @@
     "LUCES": "NO",
     "DLC": "NO",
     "FABRICANTE": "MAN",
-    "PAIS": "Brazil"
+    "PAIS": "Germany"
   },
   {
     "AUTO": "Mercedes-Benz Actros",
@@ -2103,7 +2103,7 @@
     "LUCES": "NO",
     "DLC": "NO",
     "FABRICANTE": "Mercedes-Benz",
-    "PAIS": "Brazil"
+    "PAIS": "Germany"
   },
   {
     "AUTO": "Volkswagen Constellation",
@@ -2355,7 +2355,7 @@
     "LUCES": "SI",
     "DLC": "SI",
     "FABRICANTE": "Ligier",
-    "PAIS": "Brazil"
+    "PAIS": "France"
   },
   {
     "AUTO": "Lister Storm GTM",
@@ -2391,7 +2391,7 @@
     "LUCES": "SI",
     "DLC": "NO",
     "FABRICANTE": "Chevrolet",
-    "PAIS": "Brazil"
+    "PAIS": "USA"
   },
   {
     "AUTO": "Chevrolet Corvette C3.R",
@@ -2517,7 +2517,7 @@
     "LUCES": "SI",
     "DLC": "NO",
     "FABRICANTE": "Corvette",
-    "PAIS": "England"
+    "PAIS": "USA"
   },
   {
     "AUTO": "Porsche 911 RSR GTE",
@@ -2571,7 +2571,7 @@
     "LUCES": "SI",
     "DLC": "NO",
     "FABRICANTE": "BMW",
-    "PAIS": "England"
+    "PAIS": "Germany"
   },
   {
     "AUTO": "BMW M4 GT4",
@@ -2769,7 +2769,7 @@
     "LUCES": "SI",
     "DLC": "SI",
     "FABRICANTE": "Lamborghini",
-    "PAIS": "Germany"
+    "PAIS": "Italy"
   },
   {
     "AUTO": "Ligier JS2 R",
@@ -2877,7 +2877,7 @@
     "LUCES": "SI",
     "DLC": "SI",
     "FABRICANTE": "Maserati",
-    "PAIS": "Germany"
+    "PAIS": "Italy"
   },
   {
     "AUTO": "Maserati MC12 GT1",
@@ -2895,7 +2895,7 @@
     "LUCES": "SI",
     "DLC": "SI",
     "FABRICANTE": "Maserati",
-    "PAIS": "USA"
+    "PAIS": "Italy"
   },
   {
     "AUTO": "Milano GT55",
@@ -2913,7 +2913,7 @@
     "LUCES": "SI",
     "DLC": "NO",
     "FABRICANTE": "Reiza",
-    "PAIS": "England"
+    "PAIS": "Italy"
   },
   {
     "AUTO": "Milano GT36",
@@ -3147,7 +3147,7 @@
     "LUCES": "SI",
     "DLC": "NO",
     "FABRICANTE": "Chevrolet",
-    "PAIS": "UK"
+    "PAIS": "USA"
   },
   {
     "AUTO": "McLaren F1 GTR",
@@ -3309,7 +3309,7 @@
     "LUCES": "SI",
     "DLC": "NO",
     "FABRICANTE": "Nissan",
-    "PAIS": "Germany"
+    "PAIS": "Japan"
   },
   {
     "AUTO": "Porsche 962C",
@@ -4137,7 +4137,7 @@
     "LUCES": "SI",
     "DLC": "NO",
     "FABRICANTE": "Ultima",
-    "PAIS": "Brazil"
+    "PAIS": "UK"
   },
   {
     "AUTO": "Ultima GTR Race",
@@ -4155,7 +4155,7 @@
     "LUCES": "SI",
     "DLC": "NO",
     "FABRICANTE": "Ultima",
-    "PAIS": "Brazil"
+    "PAIS": "UK"
   },
   {
     "AUTO": "MetalMoro MRX Duratec Turbo P2",
@@ -4767,7 +4767,7 @@
     "LUCES": "NO",
     "DLC": "SI",
     "FABRICANTE": "Lola",
-    "PAIS": "USA"
+    "PAIS": "UK"
   },
   {
     "AUTO": "Lola B2K00 Mercedes-Benz",
@@ -4785,7 +4785,7 @@
     "LUCES": "NO",
     "DLC": "SI",
     "FABRICANTE": "Lola",
-    "PAIS": "USA"
+    "PAIS": "UK"
   },
   {
     "AUTO": "Lola B2K00 Toyota",
@@ -4803,7 +4803,7 @@
     "LUCES": "NO",
     "DLC": "SI",
     "FABRICANTE": "Lola",
-    "PAIS": "USA"
+    "PAIS": "UK"
   },
   {
     "AUTO": "Lola T95/00 Ford-Cosworth",
@@ -4821,7 +4821,7 @@
     "LUCES": "NO",
     "DLC": "SI",
     "FABRICANTE": "Lola",
-    "PAIS": "USA"
+    "PAIS": "UK"
   },
   {
     "AUTO": "Lola T95/00 Mercedes-Benz",
@@ -4839,7 +4839,7 @@
     "LUCES": "NO",
     "DLC": "SI",
     "FABRICANTE": "Lola",
-    "PAIS": "USA"
+    "PAIS": "UK"
   },
   {
     "AUTO": "Lola T98/00 Ford-Cosworth",
@@ -4857,7 +4857,7 @@
     "LUCES": "NO",
     "DLC": "SI",
     "FABRICANTE": "Lola",
-    "PAIS": "USA"
+    "PAIS": "UK"
   },
   {
     "AUTO": "Reynard 2Ki Ford-Cosworth",
@@ -4875,7 +4875,7 @@
     "LUCES": "NO",
     "DLC": "SI",
     "FABRICANTE": "Reynard",
-    "PAIS": "USA"
+    "PAIS": "UK"
   },
   {
     "AUTO": "Reynard 2Ki Honda",
@@ -4893,7 +4893,7 @@
     "LUCES": "NO",
     "DLC": "SI",
     "FABRICANTE": "Reynard",
-    "PAIS": "USA"
+    "PAIS": "UK"
   },
   {
     "AUTO": "Reynard 2Ki Mercedes-Benz",
@@ -4911,7 +4911,7 @@
     "LUCES": "NO",
     "DLC": "SI",
     "FABRICANTE": "Reynard",
-    "PAIS": "USA"
+    "PAIS": "UK"
   },
   {
     "AUTO": "Reynard 2Ki Toyota",
@@ -4929,7 +4929,7 @@
     "LUCES": "NO",
     "DLC": "SI",
     "FABRICANTE": "Reynard",
-    "PAIS": "USA"
+    "PAIS": "UK"
   },
   {
     "AUTO": "Reynard 95i Ford-Cosworth",
@@ -4947,7 +4947,7 @@
     "LUCES": "NO",
     "DLC": "SI",
     "FABRICANTE": "Reynard",
-    "PAIS": "USA"
+    "PAIS": "UK"
   },
   {
     "AUTO": "Reynard 95i Honda",
@@ -4965,7 +4965,7 @@
     "LUCES": "NO",
     "DLC": "SI",
     "FABRICANTE": "Reynard",
-    "PAIS": "USA"
+    "PAIS": "UK"
   },
   {
     "AUTO": "Reynard 95i Mercedes-Benz",
@@ -4983,7 +4983,7 @@
     "LUCES": "NO",
     "DLC": "SI",
     "FABRICANTE": "Reynard",
-    "PAIS": "USA"
+    "PAIS": "UK"
   },
   {
     "AUTO": "Reynard 98i Ford-Cosworth",
@@ -5001,7 +5001,7 @@
     "LUCES": "NO",
     "DLC": "SI",
     "FABRICANTE": "Reynard",
-    "PAIS": "USA"
+    "PAIS": "UK"
   },
   {
     "AUTO": "Reynard 98i Honda",
@@ -5019,7 +5019,7 @@
     "LUCES": "NO",
     "DLC": "SI",
     "FABRICANTE": "Reynard",
-    "PAIS": "USA"
+    "PAIS": "UK"
   },
   {
     "AUTO": "Reynard 98i Mercedes-Benz",
@@ -5037,7 +5037,7 @@
     "LUCES": "NO",
     "DLC": "SI",
     "FABRICANTE": "Reynard",
-    "PAIS": "USA"
+    "PAIS": "UK"
   },
   {
     "AUTO": "Reynard 98i Toyota",
@@ -5055,7 +5055,7 @@
     "LUCES": "NO",
     "DLC": "SI",
     "FABRICANTE": "Reynard",
-    "PAIS": "USA"
+    "PAIS": "UK"
   },
   {
     "AUTO": "Swift 009c Ford-Cosworth",
@@ -5127,7 +5127,7 @@
     "LUCES": "NO",
     "DLC": "SI",
     "FABRICANTE": "MINI",
-    "PAIS": "Germany"
+    "PAIS": "UK"
   },
   {
     "AUTO": "Citroen DS3 RX",
@@ -5145,7 +5145,7 @@
     "LUCES": "NO",
     "DLC": "SI",
     "FABRICANTE": "Citroen",
-    "PAIS": "Brazil"
+    "PAIS": "France"
   },
   {
     "AUTO": "Volkswagen Polo RX",
@@ -5181,6 +5181,78 @@
     "LUCES": "NO",
     "DLC": "SI",
     "FABRICANTE": "Mitsubishi",
-    "PAIS": "Brazil"
+    "PAIS": "Japan"
+  },
+  {
+    "AUTO": "Milano M52",
+    "ID_AUTO": -1866547074,
+    "CLASE": "S5",
+    "CLASE_TRANSLATE": "S5",
+    "ID_CLASE": 1951870600,
+    "CV": 631,
+    "PAR_NM": 631,
+    "PESO_KG": 920,
+    "REPARTO_PESO": "38.6/61.4",
+    "ANYO": 1970,
+    "MOTOR": "Mid-Rear",
+    "MODELOS": 6,
+    "LUCES": "SI",
+    "DLC": "NO",
+    "FABRICANTE": "Reiza",
+    "PAIS": "Italy"
+  },
+  {
+    "AUTO": "Porsche 917K",
+    "ID_AUTO": -1835136516,
+    "CLASE": "S5",
+    "CLASE_TRANSLATE": "S5",
+    "ID_CLASE": 1951870600,
+    "CV": 631,
+    "PAR_NM": 631,
+    "PESO_KG": 930,
+    "REPARTO_PESO": "38.8/61.2",
+    "ANYO": 1970,
+    "MOTOR": "Mid-Rear",
+    "MODELOS": 8,
+    "LUCES": "SI",
+    "DLC": "SI",
+    "FABRICANTE": "Porsche",
+    "PAIS": "Germany"
+  },
+  {
+    "AUTO": "Porsche 917LH",
+    "ID_AUTO": -1529264129,
+    "CLASE": "S5",
+    "CLASE_TRANSLATE": "S5",
+    "ID_CLASE": 1951870600,
+    "CV": 631,
+    "PAR_NM": 631,
+    "PESO_KG": 1002,
+    "REPARTO_PESO": "38.5/61.5",
+    "ANYO": 1970,
+    "MOTOR": "Mid-Rear",
+    "MODELOS": 4,
+    "LUCES": "SI",
+    "DLC": "SI",
+    "FABRICANTE": "Porsche",
+    "PAIS": "Germany"
+  },
+  {
+    "AUTO": "Lola T70 MkIIIB",
+    "ID_AUTO": -928164037,
+    "CLASE": "S5",
+    "CLASE_TRANSLATE": "S5",
+    "ID_CLASE": 1951870600,
+    "CV": 517,
+    "PAR_NM": 612,
+    "PESO_KG": 910,
+    "REPARTO_PESO": "38.8/61.2",
+    "ANYO": 1971,
+    "MOTOR": "Mid-Rear",
+    "MODELOS": 6,
+    "LUCES": "SI",
+    "DLC": "SI",
+    "FABRICANTE": "Lola",
+    "PAIS": "UK"
   }
 ]
